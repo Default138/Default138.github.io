@@ -913,3 +913,41 @@ html { scroll-padding-top: 90px; }
     .typing-code::after { display: none; }
     .card, .photo, .btn, .nav a { transition: none !important; }
 }
+
+
+/* ---------- Imagens dos projetos em destaque ---------- */
+.project-visual {
+    margin: -24px -24px 20px;
+    overflow: hidden;
+    background: #080d13;
+    border-bottom: 1px solid var(--border);
+}
+.project-visual a {
+    display: block;
+    overflow: hidden;
+}
+.project-visual img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 320ms ease, opacity 320ms ease;
+}
+.project-visual a:hover img {
+    transform: scale(1.035);
+    opacity: .92;
+}
+.project-visual figcaption {
+    padding: 7px 14px 9px;
+    color: var(--muted);
+    font-size: .78rem;
+    line-height: 1.4;
+    text-align: center;
+}
+.project-visual a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .project-visual img { transition: none; }
+}
